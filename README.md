@@ -1,4 +1,4 @@
-# Hi there 👋, I'm lsy.
+# Hi there , I'm lsy.
 
 Welcome to my GitHub profile!
 
